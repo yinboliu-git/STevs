@@ -104,6 +104,10 @@ Himg_PATH = '/path/to/adata_h_img_{sample_id}.h5ad'
 
 Apache 2.0.
 
+## LLM Usage
+
+This repository's code comments, docstrings, and documentation were refined with the assistance of **Claude Code** (Anthropic). All modifications are limited to formatting and translation of comments/docstrings to English; no source code logic, model architecture, or algorithm implementation was altered.
+
 ## Citation
 
 ```bibtex
