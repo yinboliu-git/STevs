@@ -79,9 +79,13 @@ Tested on **10x Visium spatial transcriptomics** data (human DLPFC: 151507-15167
 
 Update paths in `main.py`:
 ```python
-H5AD_PATH = '/path/to/adata_slice{sample_id}.h5ad'
-Himg_PATH = '/path/to/adata_h_img_{sample_id}.h5ad'
+H5AD_PATH = './data/adata_slice{sample_id}.h5ad'
+Himg_PATH = './data/adata_h_img_{sample_id}.h5ad'
 ```
+
+### Data Availability
+
+If you need preprocessed data, feel free to contact **stuyinboliu@qq.com**. Please note that the image-containing `.h5ad` files are very large; processing from raw data is recommended when possible. Links to the original public datasets can also be provided upon request.
 
 ## Evaluation Metrics
 
