@@ -210,7 +210,7 @@ if __name__ == '__main__':
     
     results_df = pd.DataFrame(columns=['Dataset', 'Method', 'TrainingTime(s)'])
     method = 'STevs'
-    save_path = "/home/liuyinbo/qq/save_data/cross/"
+    save_path = "./save_data/cross/"
     
     # ========= cross slice=========
     datasets_groups = [
@@ -222,8 +222,8 @@ if __name__ == '__main__':
         ]
 
   
-    h5ad_path_template = '/home/liuyinbo/qq/data/adata_slice{sample_id}.h5ad'  # Assumes file naming like adata_151507.h5ad‘
-    h5ad_img_template = '/home/liuyinbo/qq/data/adata_h_img_{sample_id}.h5ad'
+    h5ad_path_template = './data/adata_slice{sample_id}.h5ad'  # Assumes file naming like adata_151507.h5ad‘
+    h5ad_img_template = './data/adata_h_img_{sample_id}.h5ad'
     for group_idx, group_samples in enumerate(datasets_groups):
 
         print(f"Start processing dataset group {group_idx + 1}: {group_samples}")

@@ -198,7 +198,7 @@ if __name__ == '__main__':
     LEARNING_RATE = 1e-4
     EPOCHS = 1 #100 
     all_epochs = 100
-    save_path = "/home/liuyinbo/qq/save_data/inner/"
+    save_path = "./save_data/inner/"
     results_df = pd.DataFrame(columns=['Dataset', 'Method', 'TrainingTime(s)'])
     # *** MODIFIED: Loss function weights, added alignment_weight ***
     LOSS_WEIGHTS = {
@@ -216,8 +216,8 @@ if __name__ == '__main__':
     # datasets = ['a1', 'a2', 'p1','p2']
     for dataset in datasets:
         
-        H5AD_PATH = f'/home/liuyinbo/qq/data/adata_slice{dataset}.h5ad'
-        Himg_PATH = f'/home/liuyinbo/qq/data/adata_h_img_{dataset}.h5ad'
+        H5AD_PATH = f'./data/adata_slice{dataset}.h5ad'
+        Himg_PATH = f'./data/adata_h_img_{dataset}.h5ad'
         
         adata_h5 = sc.read_h5ad(H5AD_PATH)
         adata_img = sc.read_h5ad(Himg_PATH)
